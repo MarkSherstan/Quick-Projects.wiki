@@ -13,7 +13,7 @@ pip3 install imutils
 ```
 
 ## Use
-Photos must be 1125 × 2436 and `*.PNG` format.
+Photos must be 1125 × 2436 and `*.PNG` format (iPhone XS screenshot).
 
 1. Upload IV screenshot to a folder called `screenShots`
 2. Retrieve the most up to date GAME_MASTER.json file in your command line with: `wget https://raw.githubusercontent.com/pokemongo-dev-contrib/pokemongo-game-master/master/versions/latest/GAME_MASTER.json`
