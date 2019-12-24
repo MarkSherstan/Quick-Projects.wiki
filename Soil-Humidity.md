@@ -26,7 +26,7 @@ The top of the case was modified from [this](https://www.thingiverse.com/thing:9
 <img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/resources/wiringDiagram.png" width="500">
 </p>
 
-## Cover Photo
+## Photo
 <p align="center">
 <img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/resources/coverPhoto1.png" width="500">
 </p>
