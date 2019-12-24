@@ -1,6 +1,6 @@
 Program for determining the soil humidity levels in various house hold planters.
 <p align="center">
-<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/coverPhoto2.png" width="300">
+<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/resources/coverPhoto2.png" width="300">
 </p>
 
 # Soil Humidity Classifier for Home Plants
@@ -27,10 +27,10 @@ The top of the case was modified from [this](https://www.thingiverse.com/thing:9
 
 ## Wiring schematic
 <p align="center">
-<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/wiringDiagram.png" width="500">
+<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/resources/wiringDiagram.png" width="500">
 </p>
 
 ## Cover Photo
 <p align="center">
-<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/coverPhoto1.png" width="500">
+<img src="https://github.com/MarkSherstan/Quick-Projects/blob/master/soilHumidity/resources/coverPhoto1.png" width="500">
 </p>
