@@ -1,4 +1,4 @@
-Mint is an online finance/budget planner but lacks a .csv import option as of 2019. The following script can be used to speed up importing large amounts of transactions. This project was also used to learn how to control ones computer GUI inputs with python.
+Mint is an online finance/budget planner but lacks a .csv import option as of 2019. The following script can be used to speed up importing large amounts of transactions. This project was also used to learn how to control ones computer inputs with python.
 
 # CSV Configuration
 The CSV file must have the following headers and be in the form of (example .csv file is provided):
