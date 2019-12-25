@@ -11,7 +11,7 @@ Build and upload with PlatformIO or copy and paste `\src\main.cpp` excluding the
 The 7 segment display values correspond to the relative humidity. For example 1 indicates 0-10% relative humidity, 2 indicates 10-20% relative humidity, etc... For greater than 90% relative humidity the decimal point will flash.
 
 ## Specs and Data Sheets
-Sensor purchased from Banggood and came with the following information:
+Sensor purchased from [Banggood](https://www.banggood.com/5Pcs-Soil-Humidity-Sensor-Hygrometer-Measure-Module-For-Arduino-AVR-p-1046991.html?rmmds=buy&cur_warehouse=CN) with the following information:
 
 * Supply voltage: 3.3V or 5V
 * Operating current: less than 20mA
