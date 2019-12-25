@@ -1,0 +1,3 @@
+Many of the sensors outlined are from mass sensor kits or sensors that are cheap and widely available. I will continue to add code and examples as more sensors are acquired.
+
+Each sub directory inside `\miscArduinoSensors` has the info, references, data sheets, or README's to get started. At the top of any main file the necessary pinout and any variables that require a set value such as a resistor or boolean state are outlined. 
