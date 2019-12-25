@@ -1,6 +1,6 @@
 Programs and dependencies that communicate near real time with a serial port.
 
-## Arduino Serial
+## Arduino Serial Source
 Use the `arduinoSerial.ino` as a source for serial port data. The sketch simply reads an integer value from an Analog pin and writes it as bytes with a two byte header check.
 
 ## C++
@@ -24,6 +24,4 @@ numSignals = 1
 ```
 
 ## MATLAB
-See the MATLAB folder two different methods of reading in serial data. The link can be found here.
-
-Put link here!!!
+See the MATLAB folder two different methods of reading in serial data. The tutorial link can be found [here](https://github.com/MarkSherstan/Quick-Projects/wiki/MATLAB-Functions).
