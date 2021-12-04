@@ -11,19 +11,16 @@ Code for actuating robot claw based on Aruco marker IDs and distances for the 20
 3. Use either `trackAruco` for straight image processing or `blockManipulator` to coordinate with a gripper over serial (need Arduino with `main.ino` sketch)
 
 ### ArUco Raw
-
+Code for calibrating a camera based on ArUco markers. 
 
 ### Camera Threading
-
+Camera class that runs image capture on a separate thread to allow for optimal frame rates. 
 
 ### Stream
-
+Very basic script for getting a webcam stream and displaying it in a window. Press `q` to end the program.
 
 ### HSV Slider
 Filters webcam image in HSV color range so that a threshold value can be found for a mask or filter. Adjust the sliders and record values for later use. Press `q` to end the program.
-
-
-
 
 ## C++
 Future development.
