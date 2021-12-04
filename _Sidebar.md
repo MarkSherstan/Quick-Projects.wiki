@@ -39,5 +39,5 @@
 * [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/soilHumidity)
 
 ### Stocks
-* 
+* [Wiki](https://github.com/MarkSherstan/Quick-Projects/wiki/Stocks)
 * [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/stocks)
