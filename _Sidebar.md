@@ -27,7 +27,8 @@
 * [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/PWM)
 
 ### Python Sleep
-
+* [Wiki](https://github.com/MarkSherstan/Quick-Projects/wiki/Python-Sleep)
+* [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/pythonSleep)
 
 ### Serial Port
 * [Wiki](https://github.com/MarkSherstan/Quick-Projects/wiki/Serial-Port)
@@ -38,4 +39,5 @@
 * [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/soilHumidity)
 
 ### Stocks
-
+* 
+* [Code](https://github.com/MarkSherstan/Quick-Projects/tree/master/stocks)
